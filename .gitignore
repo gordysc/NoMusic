@@ -1,0 +1,14 @@
+# Build output
+build/
+*.app
+
+# macOS
+.DS_Store
+
+# Swift / editor
+.build/
+.swiftpm/
+.cache/
+.vscode/
+.idea/
+*.xcodeproj/xcuserdata/
